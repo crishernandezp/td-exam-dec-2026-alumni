@@ -8,3 +8,6 @@ terraform.tfstate.backup
 .terraform.lock.hcl
 .terraform.tfstate.lock.info
 src/__pycache__/
+imat-td-2026-202308033-3fbf344fdcb4.json
+
+
