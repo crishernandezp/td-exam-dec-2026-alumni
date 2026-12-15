@@ -41,8 +41,8 @@ jobs:
     - name: Deploy to GKE
       run: |
         gcloud container clusters get-credentials $GKE_CLUSTER --zone $GKE_ZONE --project $PROJECT_ID
-        kubectl apply -f api-gw-configmap.yaml
         kubectl apply -f api-gw-deployment.yaml
+        kubectl apply -f api-gw-configmap.yaml
         kubectl apply -f api-gw-svc.yaml
         kubectl apply -f redis-hl-svc.yaml
         kubectl apply -f redis-secret.yaml
