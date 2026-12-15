@@ -8,7 +8,7 @@ data:
   config.json: |
     {
       "port": 8080,
-      "redis_write_host": redis,
-      "redis_read_host": redis-svc,
+      "redis_write_host": POST/notes,
+      "redis_read_host": GET/notes,
       "redis_port": 6379
     }
